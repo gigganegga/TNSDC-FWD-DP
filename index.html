@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjay Kumar S - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.52/build/spline-viewer.js"></script>
+</head>
+<body class="bg-custom-gradient min-h-screen flex flex-col">
+    <canvas id="particle-canvas"></canvas>
+
+    <header class="sticky top-0 z-50 bg-white bg-opacity-90 dark:bg-gray-800 dark:bg-opacity-90 backdrop-blur-md shadow-lg rounded-b-2xl m-2 sm:m-4 p-4 transition-colors duration-500">
+        <nav class="container mx-auto flex justify-between items-center flex-wrap">
+            <a href="#" class="text-3xl sm:text-4xl font-extrabold text-gray-900 dark:text-gray-100 animate-pulse">SK</a>
+            
+            <div class="flex items-center space-x-4">
+                <button id="theme-toggle" class="p-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors focus:outline-none text-gray-900 dark:text-gray-100 text-2xl">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+
+                <button id="mobile-menu-button" class="md:hidden text-gray-900 dark:text-gray-100 text-3xl p-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+            <ul class="hidden md:flex space-x-6 lg:space-x-10 text-lg font-medium text-gray-900 dark:text-gray-100">
+                <li class="pop-on-hover"><a href="#home" class="hover:text-primary-color transition-colors">Home</a></li>
+                <li class="pop-on-hover"><a href="#about" class="hover:text-primary-color transition-colors">About Me</a></li>
+                <li class="pop-on-hover"><a href="#contact" class="hover:text-primary-color transition-colors">Contact</a></li>
+            </ul>
+        </nav>
+        
+        <div id="mobile-menu" class="mobile-menu-transition md:hidden mt-4 text-center text-gray-900 dark:text-gray-100">
+            <ul class="flex flex-col space-y-4 text-lg font-medium">
+                <li class="pop-on-hover"><a href="#home" class="block py-2 hover:text-primary-color transition-colors">Home</a></li>
+                <li class="pop-on-hover"><a href="#about" class="block py-2 hover:text-primary-color transition-colors">About Me</a></li>
+                <li class="pop-on-hover"><a href="#contact" class="block py-2 hover:text-primary-color transition-colors">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 sm:px-6 py-8 flex-grow">
+
+        <section id="home" class="flex flex-col items-center justify-center text-center py-16 min-h-[calc(100vh-10rem)]">
+            <div class="spline-container">
+                <spline-viewer url="https://prod.spline.design/ap8k0mp1t7Zg4-St/scene.splinecode"></spline-viewer>
+            </div>
+            
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-gray-900 dark:text-gray-100 mb-4 transition-colors duration-300">
+                Hi, I'm <span id="hero-title" class="text-primary-color"> </span>
+            </h1>
+            
+            <p class="text-xl sm:text-2xl lg:text-3xl font-medium text-light-text-color max-w-3xl animate-fade-in-up">
+                A data science student with a passion to become a full stack developer.
+            </p>
+        </section>
+        
+        <section id="about" class="bg-white bg-opacity-80 dark:bg-gray-800 dark:bg-opacity-80 p-6 sm:p-10 rounded-3xl shadow-xl mb-12 card-effect border border-gray-300 dark:border-gray-700 border-opacity-30 transition-colors duration-500">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-6 theme-text-color">About Me</h2>
+            <p class="text-base sm:text-lg text-light-text-color text-center mb-8 max-w-4xl mx-auto leading-relaxed">
+                I am a dedicated data science student in Chennai, Tamil Nadu, always seeking to expand my knowledge and skills. My journey is driven by a profound interest in combining analytical insights with the creative power of full stack development. I am excited to build intuitive and robust applications that solve real-world problems.
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 text-center">
+                <div class="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-700 dark:to-gray-800 p-6 rounded-2xl shadow-md card-effect border border-gray-300 dark:border-gray-700 transition-colors duration-500">
+                    <h3 class="text-2xl font-semibold mb-4 theme-text-color pop-on-hover">Programming Skills 💻</h3>
+                    <ul class="list-none text-lg text-light-text-color space-y-3 inline-block text-left">
+                        <li class="flex items-center pop-on-hover"><i class="fab fa-python text-gray-700 dark:text-gray-300 text-xl mr-3"></i> Python</li>
+                        <li class="flex items-center pop-on-hover"><i class="fab fa-java text-gray-700 dark:text-gray-300 text-xl mr-3"></i> Java</li>
+                        <li class="flex items-center pop-on-hover"><i class="fas fa-code text-gray-700 dark:text-gray-300 text-xl mr-3"></i> C++</li>
+                    </ul>
+                </div>
+                <div class="bg-gradient-to-br from-gray-100 to-gray-200 dark:from-gray-700 dark:to-gray-800 p-6 rounded-2xl shadow-md card-effect border border-gray-300 dark:border-gray-700 transition-colors duration-500">
+                    <h3 class="text-2xl font-semibold mb-4 theme-secondary-text-color pop-on-hover">Frontend Skills 🎨</h3>
+                    <ul class="list-none text-lg text-light-text-color space-y-3 inline-block text-left">
+                        <li class="flex items-center pop-on-hover"><i class="fab fa-html5 text-gray-700 dark:text-gray-300 text-xl mr-3"></i> HTML</li>
+                        <li class="flex items-center pop-on-hover"><i class="fab fa-css3-alt text-gray-700 dark:text-gray-300 text-xl mr-3"></i> CSS</li>
+                        <li class="flex items-center pop-on-hover"><i class="fab fa-js text-gray-700 dark:text-gray-300 text-xl mr-3"></i> JavaScript</li>
+                        <li class="flex items-center pop-on-hover"><i class="fab fa-figma text-gray-700 dark:text-gray-300 text-xl mr-3"></i> Figma</li>
+                        <li class="flex items-center pop-on-hover"><i class="fas fa-pencil-ruler text-gray-700 dark:text-gray-300 text-xl mr-3"></i> Wix Studio</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer id="contact" class="footer-bg-custom text-white rounded-t-3xl shadow-lg mt-auto p-8 sm:p-12">
+        <div class="container mx-auto">
+            
+            <div class="max-w-3xl mx-auto text-center mb-10">
+                <h2 class="text-4xl font-bold mb-4 text-white">Let's Connect 👋</h2>
+                <p class="text-gray-200 text-lg mb-8">Have a question or a project in mind? Feel free to reach out!</p>
+                <form id="contactForm" class="flex flex-col space-y-4">
+                    <input type="email" id="email" class="w-full p-4 rounded-lg bg-gray-800 bg-opacity-70 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-white transition-colors" placeholder="Your email address (optional)">
+                    <textarea id="message" rows="5" class="w-full p-4 rounded-lg bg-gray-800 bg-opacity-70 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-white transition-colors" placeholder="Your message..." required></textarea>
+                    <button type="submit" class="bg-white text-gray-900 font-semibold py-4 px-8 rounded-lg hover:bg-gray-200 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+            <div class="flex justify-center space-x-6 text-3xl mb-8">
+                <a href="#" class="text-gray-200 hover:text-white transition-colors transform hover:scale-125"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="text-gray-200 hover:text-white transition-colors transform hover:scale-125"><i class="fas fa-envelope"></i></a>
+                <a href="#" class="text-gray-200 hover:text-white transition-colors transform hover:scale-125"><i class="fab fa-instagram"></i></a>
+            </div>
+
+            <div class="text-center text-gray-300 text-sm mt-10">
+                &copy; 2024 Sanjay Kumar S. All rights reserved.
+            </div>
+            
+        </div>
+    </footer>
+
+    <div id="messageBox" class="message-box">
+        <h3 class="text-2xl font-bold mb-2 theme-text-color">Thank You! 🎉</h3>
+        <p class="text-lg text-light-text-color mb-4" id="messageBoxText">Your message has been noted.</p>
+        <button id="closeMessageBox" class="bg-primary-color text-white font-semibold py-2 px-6 rounded-lg hover:bg-gray-700 transition-colors">
+            Close
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
